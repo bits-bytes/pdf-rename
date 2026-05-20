@@ -1,3 +1,4 @@
+import javax.swing.JOptionPane;
 import javax.swing.JMenuItem;
 import javax.swing.JPopupMenu;
 
@@ -68,7 +69,26 @@ public class Main {
             recursive = true;
         }
 
+
         String finalRootPath = rootPath;
+
+        try {
+            Path checkPath = Paths.get(finalRootPath);
+
+            if (!Files.exists(checkPath) || !Files.isDirectory(checkPath)
+                    || !Files.isReadable(checkPath)) {
+                JOptionPane.showMessageDialog(null,
+                        "Fehler: Auf das Verzeichnis kann nicht zugegriffen werden!\nPfad: "
+                                + checkPath.toAbsolutePath(),
+                        "Verzeichnisfehler", JOptionPane.ERROR_MESSAGE);
+                System.exit(1);
+            }
+        } catch (Exception ex) {
+            JOptionPane.showMessageDialog(null,
+                    "Fehler: Der übergebene Pfad ist ungültig!\n" + ex.getMessage(), "Pfadfehler",
+                    JOptionPane.ERROR_MESSAGE);
+            System.exit(1);
+        }
 
         SwingUtilities.invokeLater(() -> {
 
