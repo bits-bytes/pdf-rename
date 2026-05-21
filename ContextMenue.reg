@@ -3,16 +3,16 @@ Windows Registry Editor Version 5.00
 ; Rechtsklick auf einen Ordner
 [HKEY_CLASSES_ROOT\Directory\shell\PDFRename]
 @="Verzeichnis mit PDFRename"
-"Icon"="C:\\Tools\\PDF-Rename\\PDFRename-1.0.exe"
+"Icon"="C:\\Tools\\PDF-Rename\\PDFRename\\pdfrename.exe"
 
 [HKEY_CLASSES_ROOT\Directory\shell\PDFRename\command]
-@="\"C:\\Tools\\PDF-Rename\\PDFRename-1.0.exe\" \"%1\""
+@="\"C:\\Tools\\PDF-Rename\\PDFRename\\pdfrename.exe\" \"%1\""
 
 
 ; Rechtsklick im freien Ordnerbereich (Hintergrund)
 [HKEY_CLASSES_ROOT\Directory\Background\shell\PDFRename]
 @="Verzeichnis mit PDFRename"
-"Icon"="C:\\Tools\\PDF-Rename\\PDFRename-1.0.exe"
+"Icon"="C:\\Tools\\PDF-Rename\\PDFRename\\pdfrename.exe"
 
 [HKEY_CLASSES_ROOT\Directory\Background\shell\PDFRename\command]
-@="\"C:\\Tools\\PDF-Rename\\PDFRename-1.0.exe\" \"%V\""
+@="\"C:\\Tools\\PDF-Rename\\PDFRename\\pdfrename.exe\" \"%V\""
